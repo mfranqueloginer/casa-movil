@@ -1,5 +1,5 @@
 'use strict';
-const version='casa-movil-20261228-v1';
+const version='casa-movil-20261228-v2';
 const base=self.registration.scope;
 const allowed=['./','./index.html','./casa.css','./instalar.js','./manifest.webmanifest','./casa-512.png','./casa-192.png','./casa-maskable.png','./apple-touch-icon.png','./favicon.png'].map(p=>new URL(p,base).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(allowed)).then(()=>self.skipWaiting())));
